@@ -61,7 +61,12 @@ img {
   vertical-align: middle;
 }
 
-
+svg {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  fill: currentColor;
+}
 
 /**
  * Figures
@@ -71,7 +76,8 @@ figure > img {
 }
 
 figcaption {
-  font-size: $small-font-size;
+  color: var(--text);
+  text-align: center;
 }
 
 
