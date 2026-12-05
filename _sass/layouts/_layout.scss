@@ -50,8 +50,6 @@
       display: flex;
       padding: 0.5rem;
       cursor: pointer;
-
-      svg { fill: currentColor; }
     }
 
     .trigger {
@@ -90,7 +88,7 @@
  */
 .site-footer {
   border-top: 1px solid var(--border);
-  padding: $spacing-unit 0;
+  padding: $spacing-unit * 0.5 0;
 }
 
 
@@ -108,7 +106,7 @@
 }
 
 .page-title {
-  @include relative-font-size(2);
+  @include relative-font-size(2.2);
 }
 
 .prose {
@@ -149,19 +147,10 @@
   margin: 0 auto $spacing-unit * 1.5;
   text-align: center;
 
-  h1 {
-    @include relative-font-size(2.5);
-    margin-top: 0;
-  }
-
-  p {
-    color: var(--text);
-  }
-
   &__logo {
     display: block;
-    width: 100px;
-    height: 100px;
+    width: 75px;
+    height: 75px;
     margin: 0 auto $spacing-unit * 0.5;
     border-radius: 50%;
   }

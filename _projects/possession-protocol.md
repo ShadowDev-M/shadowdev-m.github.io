@@ -1,12 +1,21 @@
 ---
 layout: project
 title: "Possession Protocol"
-summary: "Collaboration project between 20 programmers and 20 artists to make a game within 4 months."
+summary: "4-player co-op horde shooter created using Unreal Engine 5 where you can posses enemies."
 thumbnail: /assets/img/projects/possession-protocol/Homescreen.jpg
-#contributions: 
-# Tech
-# Links
-# date
+
+studio: "Ctrl + Eh"
+platform: [PC]
+tools: [Unreal Engine 5, Blueprints]
+duration: ~4 Months
+team_size: 30
+role: "Multiplayer systems programmer"
+
+links:
+  - label: Download on itch.io
+    url: https://marwan-e.itch.io/possession-protocol
+  - label: View the Source Code
+    url: https://github.com/Humber-Game-Production/GAME259_2025_Winter_A
 
 gallery_test:
   - src: /assets/img/projects/possession-protocol/Screenshot1.png
@@ -37,6 +46,8 @@ gallery_test:
 
 order: 0
 ---
+
+## Contributions
 
 Testing description and images:
 
