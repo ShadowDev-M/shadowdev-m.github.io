@@ -18,15 +18,16 @@
   a {
     display: inline-flex;
     align-items: center;
-    gap: 0.4rem;
+    gap: 0.5rem;
     color: var(--text);
 
-    &:hover {
-      color: var(--text);
-      opacity: $hover-opacity;
-      text-decoration: none;
 
-      .username { text-decoration: underline; }
+    @include on-hover {
+      opacity: $hover-opacity;
+
+      .username {
+        text-decoration: underline;
+      }
     }
   }
 
@@ -47,9 +48,8 @@
   color: var(--surface);
   background: var(--button);
   border: 2px solid var(--button);
-  //border-radius: 4px;
 
-  &:hover {
+  @include on-hover {
     color: var(--hover);
     opacity: $hover-opacity;
     text-decoration: none;
@@ -59,10 +59,51 @@
     color: var(--button);
     background: transparent;
 
-    &:hover {
+    @include on-hover {
       color: var(--button);
       background: var(--surface);
       opacity: 1;
     }
+  }
+}
+
+/**
+ * Image Grid
+ */
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--columns, 3), 1fr);
+  gap: 1rem;
+  margin-bottom: $spacing-unit;
+
+  a {
+    display: block;
+
+    @include on-hover {
+      opacity: $hover-opacity;
+    }
+  }
+
+  @include media-query($on-palm) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/**
+ * Video Embeds
+ */
+.video-embed {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  margin-bottom: $spacing-unit;
+  overflow: hidden;
+
+  iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
   }
 }

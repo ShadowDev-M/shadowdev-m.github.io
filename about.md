@@ -18,7 +18,7 @@ I’m always open to learning more and broadening my skill set, so if you have a
 
 You can also check out some of the projects I've worked on below by clicking on the slides or going to the projects page:
 
-{% include carousel.html type="home" label="Projects" %}
+{% include embeds/carousel.html type="home" label="Projects" %}
 
 <div class="text-center">
   {%- assign page = site.pages | where: 'path', 'projects.md' | first -%}

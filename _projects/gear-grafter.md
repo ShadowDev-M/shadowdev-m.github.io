@@ -7,7 +7,7 @@ thumbnail: /assets/img/projects/gear-grafter/BigLogo.png
 studio: "Mania Makers"
 platform: [PC]
 tools: [C++, Lua, OpenGL, SDL2]
-duration: ~8 Months
+duration: August 2025 - April 2026
 team_size: 5
 role: "Graphics, Physics Programmer"
 

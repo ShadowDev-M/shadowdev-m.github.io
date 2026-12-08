@@ -67,10 +67,8 @@
     height: 48px;
   }
 
-  &:hover {
-    color: var(--button);
+  @include on-hover {
     opacity: $hover-opacity;
-    text-decoration: none;
   }
 
   @include media-query($on-palm) {
@@ -109,10 +107,8 @@
   border-radius: 50%;
   cursor: pointer;
 
-  &:hover {
-    color: var(--button);
+  @include on-hover {
     opacity: $hover-opacity;
-    text-decoration: none;
   }
 
   &[aria-current="true"] {

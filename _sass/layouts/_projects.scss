@@ -17,13 +17,13 @@
     display: block;
     color: inherit;
 
-    &:hover {
-      //color: var(--hover);
-      opacity: $hover-opacity;
+    @include on-hover {
       text-decoration: none;
-    }
 
-    &:hover .project-entry__title { text-decoration: underline; }
+      .project-entry__title {
+        text-decoration: underline;
+      }
+    }
   }
 
   img {
@@ -31,6 +31,10 @@
     width: 100%;
     aspect-ratio: 1 / 1;
     object-fit: cover;
+
+    @include on-hover {
+      opacity: $hover-opacity;
+    }
   }
 
   &__title {

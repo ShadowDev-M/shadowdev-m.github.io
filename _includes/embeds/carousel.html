@@ -13,9 +13,9 @@
             </div>
           {%- endfor -%}
         {%- elsif include.type == 'gallery' -%}
-          {%- for img in include.items -%}
+          {%- for img in include.images -%}
           <div class="embla__slide">
-            <a class="embla__link pswp-link" href="{{ img.src | relative_url }}" data-pswp-width="{{ img.width }}" data-pswp-height="{{ img.height }}" data-cropped="true" data-caption="{{ img.alt | escape }}">
+            <a class="embla__link pswp-link" href="{{ img.src | relative_url }}" data-pswp-width="{{ img.width }}" data-pswp-height="{{ img.height }}" data-cropped="true" data-caption="{{ img.caption | escape }}">
               <img class="embla__img" src="{{ img.src | relative_url }}" alt="{{ img.alt | escape }}">
             </a>
           </div>
