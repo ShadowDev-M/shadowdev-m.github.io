@@ -1,7 +1,7 @@
 # SEO Settings
 title: "Massimo Scaturchio"
 tagline: "Personal Portfolio Website"
-description: "I'm a game developer who's trying to create unique experiences within the gaming medium."
+description: "I'm a game developer who's trying to create unique and memorable games."
 logo: /assets/img/favicons/logo/logo.png
 
 # URL Settings
@@ -29,7 +29,6 @@ defaults:
 
 # Build Settings
 plugins:
-  - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
 
@@ -53,3 +52,4 @@ exclude:
   - vendor/
   - README.md
   - .idea # Jekyll already excludes and files/folders that start with - or . but for some reason the site still rebuilds itself if it detects changes for this folder
+  - assets/vendor/VERSIONS.md

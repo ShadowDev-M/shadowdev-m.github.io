@@ -1,0 +1,7 @@
+<div class="image-grid pswp-gallery" style="--columns: {{ include.columns | default: 2 }}">
+  {%- for img in include.images -%}
+    <a class="pswp-link" href="{{ img.src | relative_url }}" data-pswp-width="{{ img.width }}" data-pswp-height="{{ img.height }}">
+      <img src="{{ img.src | relative_url }}" width="{{ img.width }}" height="{{ img.height }}" alt="{{ img.alt | escape }}" loading="lazy">
+    </a>
+  {%- endfor -%}
+</div>

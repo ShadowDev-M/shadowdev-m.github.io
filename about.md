@@ -1,28 +1,26 @@
 ---
-layout: page
+layout: about
 title: About
 permalink: /about/
 ---
 
-This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
+Hello, I’m Massimo.
 
-You can find the source code for Minima at GitHub:
-[jekyll][jekyll-organization] /
-[minima](https://github.com/jekyll/minima)
+I’m a game programmer who’s just starting out in the industry. However, what I might lack in experience I make up for in ambition and the drive to create unforgettable games.
 
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
+Ever since I was a kid I've loved video games. Playing them of course, but I also love the work that goes into creating them. Video games are the culmination of hours upon hours of work all put into a single project by people who hope that others will experience and enjoy what they’ve made. Even with the ever evolving nature of this industry, I still believe that the most memorable games are made by those who put in the work and truly care about what they are making.
 
+I’ve worked on both large and small scale projects as a gameplay systems programmer and designer. I also have experience working with Entity Component Systems, the graphics pipeline, and other modern game engine architectures while working on my own C++ game engines.
 
-[jekyll-organization]: https://github.com/jekyll
+I’m always open to learning more and broadening my skill set, so if you have any opportunities and are looking for people to join, or just want to talk about video games and the industry, feel free to email me or reach me on any of my socials:
 
-{% include social.html %}
-{% include social.html vertical = true %}
-{% include social.html show_username=true %}
 {% include social.html show_username=true vertical=true %}
 
+You can also check out some of the projects I've worked on below by clicking on the slides or going to the projects page:
+
+{% include embeds/carousel.html type="home" label="Projects" %}
+
 <div class="text-center">
-  {%- assign about_page = site.pages | where: 'path', 'about.md' | first -%}
-  <a class="button button--transparent" href="{{ about_page.url | default: '/about/' | relative_url }}">View More</a>
+  {%- assign page = site.pages | where: 'path', 'projects.md' | first -%}
+  <a class="button button--transparent" href="{{ page.url | default: '/projects/' | relative_url }}">Go to Projects Page</a>
 </div>

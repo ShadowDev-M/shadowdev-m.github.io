@@ -1,0 +1,39 @@
+<div class="embla{% if include.type == 'gallery' %} pswp-gallery{% endif %}" role="region" aria-roledescription="carousel" aria-label="{{ include.label | default: 'Image Carousel' }}">
+  <div class="embla__stage">
+    <div class="embla__viewport">
+      <div class="embla__container">
+        {%- if include.type == 'home' -%}
+          {%- assign sorted_projects = site.projects | sort: "order", "last" -%}
+          {%- for project in sorted_projects -%}
+            {%- assign thumbnail = project.thumbnail | default: '/assets/img/projects/ProjectPlaceholder.png' -%}
+            <div class="embla__slide">
+              <a class="embla__link" href="{{ project.url | relative_url }}" data-caption="{{ project.title | escape }}">
+                <img class="embla__img" src="{{ thumbnail | relative_url }}" alt="{{ project.title | escape }}">
+              </a>
+            </div>
+          {%- endfor -%}
+        {%- elsif include.type == 'gallery' -%}
+          {%- for img in include.images -%}
+          <div class="embla__slide">
+            <a class="embla__link pswp-link" href="{{ img.src | relative_url }}" data-pswp-width="{{ img.width }}" data-pswp-height="{{ img.height }}" data-cropped="true" data-caption="{{ img.caption | escape }}">
+              <img class="embla__img" src="{{ img.src | relative_url }}" alt="{{ img.alt | escape }}">
+            </a>
+          </div>
+          {%- endfor -%}
+        {%- endif -%}
+      </div>
+    </div>
+
+    {%- assign menu_icons = '/assets/img/favicons/menu-icons.svg' | relative_url -%}
+    <button class="embla__btn embla__prev" type="button" aria-label="Scroll to previous">
+      <svg aria-hidden="true"><use href="{{ menu_icons }}#left"></use></svg>
+    </button>
+
+    <button class="embla__btn embla__next" type="button" aria-label="Scroll to next">
+      <svg aria-hidden="true"><use href="{{ menu_icons }}#right"></use></svg>
+    </button>
+  </div>
+
+  <div class="embla__caption" aria-live="polite"></div>
+  <div class="embla__dots"></div>
+</div>

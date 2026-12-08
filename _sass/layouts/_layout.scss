@@ -17,11 +17,11 @@
 
 .site-title {
   @include relative-font-size(1.625);
-  font-weight: 300;
+  font-weight: $base-font-weight * 0.75;
   letter-spacing: -1px;
 
   &,
-  &:visited { color: var(--strong); }
+  &:visited { color: var(--text); }
 }
 
 .site-header__actions {
@@ -50,8 +50,6 @@
       display: flex;
       padding: 0.5rem;
       cursor: pointer;
-
-      svg { fill: currentColor; }
     }
 
     .trigger {
@@ -90,7 +88,7 @@
  */
 .site-footer {
   border-top: 1px solid var(--border);
-  padding: $spacing-unit 0;
+  padding: $spacing-unit * 0.5 0;
 }
 
 
@@ -103,9 +101,13 @@
   flex: 1;
 }
 
-.page-title {
-  @include relative-font-size(2);
+.page-header {
   margin-bottom: $spacing-unit;
+}
+
+.page-title {
+  margin-bottom: $spacing-unit / 3;
+  @include relative-font-size(2);
 }
 
 .prose {
@@ -146,19 +148,10 @@
   margin: 0 auto $spacing-unit * 1.5;
   text-align: center;
 
-  h1 {
-    @include relative-font-size(2.5);
-    margin-top: 0;
-  }
-
-  p {
-    color: var(--muted);
-  }
-
   &__logo {
     display: block;
-    width: 100px;
-    height: 100px;
+    width: 75px;
+    height: 75px;
     margin: 0 auto $spacing-unit * 0.5;
     border-radius: 50%;
   }

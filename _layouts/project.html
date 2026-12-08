@@ -2,27 +2,78 @@
 layout: default
 ---
 
-<!-- TODO: For the projects, might do something like how minima already does posts -->
+<article class="project">
 
-<!--
-<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+  <header class="page-header">
+    <h1 class="page-title">{{ page.title | escape }}</h1>
 
-  <header class="post-header">
-    <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
-    <p class="post-meta">
-      <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
-        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-        {{ page.date | date: date_format }}
-      </time>
-      {%- if page.author -%}
-        • <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span class="p-author h-card" itemprop="name">{{ page.author }}</span></span>
-      {%- endif -%}</p>
+    <div class="project-header">
+      {%- if page.studio or page.platform or page.tools or page.duration or page.team_size or page.role -%}
+        <dl class="project-info">
+          {%- if page.studio -%}
+            <div class="project-info__item">
+              <dt>Studio:</dt>
+              <dd>{{ page.studio | escape }}</dd>
+            </div>
+          {%- endif -%}
+
+          {%- if page.platform -%}
+            <div class="project-info__item">
+              <dt>Platform:</dt>
+              <dd>{{ page.platform | join: ", " | escape }}</dd>
+            </div>
+          {%- endif -%}
+
+          {%- if page.tools -%}
+            <div class="project-info__item">
+              <dt>Tools:</dt>
+              <dd>{{ page.tools | join: ", " | escape }}</dd>
+            </div>
+          {%- endif -%}
+
+          {%- if page.duration -%}
+            <div class="project-info__item">
+              <dt>Duration:</dt>
+              <dd>{{ page.duration | escape }}</dd>
+            </div>
+          {%- endif -%}
+
+          {%- if page.team_size -%}
+            <div class="project-info__item">
+              <dt>Team Size:</dt>
+              <dd>{{ page.team_size | escape }}</dd>
+            </div>
+          {%- endif -%}
+
+          {%- if page.role -%}
+            <div class="project-info__item">
+              <dt>Role:</dt>
+              <dd>{{ page.role | escape }}</dd>
+            </div>
+          {%- endif -%}
+        </dl>
+      {%- endif -%}
+
+      <div class="project-description">
+        {%- if page.summary -%}
+          <p class="project-summary">
+            {{ page.summary | escape }}
+          </p>
+        {%- endif -%}
+
+        {%- if page.links -%}
+          <p class="project-links">
+            {%- for link in page.links -%}
+              <a class="button button--transparent" href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label | escape }}</a>
+            {%- endfor -%}
+          </p>
+        {%- endif -%}
+      </div>
+    </div>
   </header>
 
-  <div class="post-content e-content" itemprop="articleBody">
+  <div class="prose">
     {{ content }}
   </div>
 
-  <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
 </article>
--->

@@ -61,7 +61,12 @@ img {
   vertical-align: middle;
 }
 
-
+svg {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  fill: currentColor;
+}
 
 /**
  * Figures
@@ -71,7 +76,8 @@ figure > img {
 }
 
 figcaption {
-  font-size: $small-font-size;
+  color: var(--text);
+  text-align: center;
 }
 
 
@@ -119,7 +125,8 @@ a {
  * Blockquotes
  */
 blockquote {
-  color: var(--muted);
+  color: var(--text);
+  font-weight: $base-font-weight * 0.5;
   border-left: 4px solid var(--border);
   padding-left: $spacing-unit / 2;
   @include relative-font-size(1.125);
