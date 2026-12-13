@@ -6,7 +6,7 @@ logo: /assets/img/favicons/logo/logo.png
 
 # URL Settings
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://shadowdev-m.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://massimoscaturchio.com" # the base hostname & protocol for your site, e.g. http://example.com
 
 # Collections
 collections:
