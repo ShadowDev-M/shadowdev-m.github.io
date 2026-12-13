@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://massimoscaturchio.com/sitemap.xml
